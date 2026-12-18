@@ -799,7 +799,7 @@ def try_module(f, blocks=96, knobs=None, x=None, outputs=None, chans=1, outputs_
     if x is None:
         t = np.arange(blocks * 32) / SR
         x = (0.5 * np.exp(-(t % 0.25) / 0.08) * np.sin(2 * np.pi * 110 * t)).astype(np.float32)
-    kn = np.zeros(11, np.float32)
+    kn = np.zeros(8, np.float32)
     if knobs is not None:
         kn[:len(knobs)] = knobs
     counts, peak = [], 0.0
